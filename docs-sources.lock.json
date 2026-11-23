@@ -3,7 +3,7 @@
   "sources": [
     {
       "name": "illuminatio-parent",
-      "commit": "41988aece55675cd94715b7531070baffd37a93f",
+      "commit": "d46a4aecf3c0af251edd671c6d562f29ee8bab17",
       "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-parent"
     },
@@ -87,7 +87,7 @@
     },
     {
       "name": "illuminatio-portfolio",
-      "commit": "aaba4eb2a246784c665fffc6cd0c01eb3a22d2dc",
+      "commit": "ec0478df8f5e9ffb0fbf9990611aa756fda5a16f",
       "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-portfolio"
     },
@@ -159,7 +159,7 @@
     },
     {
       "name": "illuminatio-datamart",
-      "commit": "edb1c0976b1f3e6bc55823972876b83e7b1d64cc",
+      "commit": "114b3a2d46a20fc3c0ad40d47854afe2043bd28c",
       "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-datamart"
     },
@@ -183,7 +183,7 @@
     },
     {
       "name": "illuminatio-testdata",
-      "commit": "8868c052804576ea7e1b3d00f115f918edfc69aa",
+      "commit": "50a1040e353d5d4a4cdfddd8f95b07343092b79d",
       "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-testdata"
     },
