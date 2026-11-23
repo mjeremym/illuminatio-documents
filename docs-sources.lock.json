@@ -3,224 +3,224 @@
   "sources": [
     {
       "name": "illuminatio-parent",
-      "commit": "d8496e1c7b3394a8d00655d4c56ff6a8e2b92cc7",
-      "branch": "codex/document-illuminatio-project",
+      "commit": "41988aece55675cd94715b7531070baffd37a93f",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-parent"
     },
     {
       "name": "illuminatio-config",
-      "commit": "611491085b1b5e562d15ffdefe24db0a35cc5349",
-      "branch": "codex/documentation",
+      "commit": "7d8f3de25ca0bbba7ea87661809c2c83fbcc6496",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-config"
     },
     {
       "name": "illuminatio-registry",
-      "commit": "c37ac08e33fc9fd1127c8474dec331dfeeb7ce42",
-      "branch": "codex/documentation",
+      "commit": "6ca71412c82aef41af2cccd6292f93f438cbad96",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-registry"
     },
     {
       "name": "illuminatio-admin",
-      "commit": "a992ad61ad037b20f9a28f153096de8b96fc15d0",
-      "branch": "codex/documentation",
+      "commit": "a77014b84237edbc3fb071a1b920abdbd7cba8c3",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-admin"
     },
     {
       "name": "illuminatio-gateway",
-      "commit": "4421b004ac9bde9c335fdf0d6db703be3d0b3d9b",
-      "branch": "codex/documentation",
+      "commit": "f2a3a45ae18977b1775cb5cd3384a4ebe5e648d7",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-gateway"
     },
     {
       "name": "illuminatio-client-api",
-      "commit": "9096043bc693b1e05523842125a026e6dabddf90",
-      "branch": "codex/documentation",
+      "commit": "8df76de80ab1303fcef34a2f1ddde212ce2622a3",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-client-api"
     },
     {
       "name": "illuminatio-security",
-      "commit": "20ee15a48331d23bb40847db472f74237dc39b61",
-      "branch": "codex/documentation",
+      "commit": "b4424f57741d65fd50a7407d9c64dc92efbf96c1",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-security"
     },
     {
       "name": "illuminatio-common",
-      "commit": "d0144fba0f18ae0f1c509a402cd5c726fb7899d9",
-      "branch": "codex/documentation",
+      "commit": "1da2981641f8f53ea02fa33c7618ca345e9a13af",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-common"
     },
     {
       "name": "illuminatio-calculation-strata",
-      "commit": "c62df41fe6b72866de8590d028bb8a67bac57b2a",
-      "branch": "codex/documentation",
+      "commit": "bcf8b39a6ce72300b4d4be72564fcc0a52c2897f",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-calculation-strata"
     },
     {
       "name": "illuminatio-organisation",
-      "commit": "c087bf6a56971c184bb424c9986cea85ae4af336",
-      "branch": "codex/documentation",
+      "commit": "1e6990b8d8f02bcc91485e0aedc43107e4f91202",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-organisation"
     },
     {
       "name": "illuminatio-calendar",
-      "commit": "048d5b1a70164664d903300e84dda315c9505768",
-      "branch": "codex/documentation",
+      "commit": "5e3f6b9d4610b0100a61e6b5e4adda4ae93a269b",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-calendar"
     },
     {
       "name": "illuminatio-market",
-      "commit": "858504869c3089c7080adbba450d6ab56befcec5",
-      "branch": "codex/documentation",
+      "commit": "2716805dc113d3d81ae9c662de195e2f6734fffe",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-market"
     },
     {
       "name": "illuminatio-trade",
-      "commit": "bc2322bb20af722a788ee45cd59d9510264e0ea5",
-      "branch": "codex/documentation",
+      "commit": "37ac82b0dd8af2d138fbba0efc0d2567ffbcfe9b",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-trade"
     },
     {
       "name": "illuminatio-allocation",
-      "commit": "7417f9d18296da721577156b594ff71c7d32974b",
-      "branch": "codex/documentation",
+      "commit": "01f0b9346907fa0cf1a55d4ea16ba89a1b1a4813",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-allocation"
     },
     {
       "name": "illuminatio-portfolio",
-      "commit": "329bcdb56de23f24cc3a14bafa0352cd70ac9b69",
-      "branch": "codex/documentation",
+      "commit": "aaba4eb2a246784c665fffc6cd0c01eb3a22d2dc",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-portfolio"
     },
     {
       "name": "illuminatio-treasury",
-      "commit": "99913148ed84f068f908d1f766b2d7f69b245f41",
-      "branch": "codex/documentation",
+      "commit": "5d9bac20e2c6660176d32d11841fdfa9537fcef7",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-treasury"
     },
     {
       "name": "illuminatio-entitlement",
-      "commit": "c403f1c66f6d6d68123b145ecd74fa0107ed6926",
-      "branch": "codex/documentation",
+      "commit": "53724ad2ea0daad51fa6098bb1b52948334d6678",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-entitlement"
     },
     {
       "name": "illuminatio-charge",
-      "commit": "ef2c77280ba7b9005e9768221b6acb57c0a3d6d9",
-      "branch": "codex/documentation",
+      "commit": "92b75bb229808856c2736b7519f647fa3e0dfc21",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-charge"
     },
     {
       "name": "illuminatio-risk",
-      "commit": "f5e08f43c5d3a6309526da884f9a73590c1203fb",
-      "branch": "codex/documentation",
+      "commit": "0ecc2e8de4f80665ae04411c0f07caae3073aaa4",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-risk"
     },
     {
       "name": "illuminatio-compute",
-      "commit": "450cb6d59777c92c6ed89124bc86f8f8b705038d",
-      "branch": "codex/documentation",
+      "commit": "93d62cb06a7fb0dfab3474fa4eee53a36736983a",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-compute"
     },
     {
       "name": "illuminatio-subledger",
-      "commit": "f141d358e8225c7aff62ce3a51bc815d891e7aee",
-      "branch": "codex/documentation",
+      "commit": "1656e8965e4575aa7f2516543ee265fde46f2271",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-subledger"
     },
     {
       "name": "illuminatio-gl",
-      "commit": "12f318c6b2f43ecdbbf3d283c74bdd3159a26baa",
-      "branch": "codex/documentation",
+      "commit": "67da7f86fd1d72dc14611ce22ca8f08efaad377c",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-gl"
     },
     {
       "name": "illuminatio-scheduler",
-      "commit": "18b8df1965e70ac6f4d2f8b7891c93316092dbe0",
-      "branch": "codex/documentation",
+      "commit": "38429efb031866dcca62ea120ce0f4e50b7785b0",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-scheduler"
     },
     {
       "name": "illuminatio-settlement",
-      "commit": "cadd62ce65eb00adc2cbb5181102334f967e175b",
-      "branch": "codex/documentation",
+      "commit": "c6de4190b5f694615a8095ab23faea99a5deb80b",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-settlement"
     },
     {
       "name": "illuminatio-lifecycle",
-      "commit": "827b454c3a52c4e15df72a00e7cb79691dfbb2b1",
-      "branch": "codex/documentation",
+      "commit": "1ac0b3ac83171f95d0b5a1cbc1f267c3e307e89f",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-lifecycle"
     },
     {
       "name": "illuminatio-swift",
-      "commit": "3963fce26d0ed697936ad46e3d4566166c699b19",
-      "branch": "codex/documentation",
+      "commit": "9dfcb45c26b761f83d41161eb4bc76bea5a9e11f",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-swift"
     },
     {
       "name": "illuminatio-datamart",
-      "commit": "c89a7eae4c5243f4b6647df63cb4142d5a6574cd",
-      "branch": "codex/documentation",
+      "commit": "edb1c0976b1f3e6bc55823972876b83e7b1d64cc",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-datamart"
     },
     {
       "name": "illuminatio-search",
-      "commit": "e789d8f1c62b85acda8ae3ea0539ad36eb1ecbea",
-      "branch": "codex/documentation",
+      "commit": "5eba2be7f9372fd233d9f27eb644841dc98f8dcf",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-search"
     },
     {
       "name": "illuminatio-spyglass",
-      "commit": "cad1da3d3912d33f3efe58ca00ca4441c14419d2",
-      "branch": "codex/documentation",
+      "commit": "deec7e37b284620535fce239cb1d3d2ff1b4b5ed",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-spyglass"
     },
     {
       "name": "illuminatio-ai",
-      "commit": "47d169b0d6bb79aed80bf9770dcfc666e0b96bbc",
-      "branch": "codex/documentation",
+      "commit": "b13d1f99c0bcdfe12f0353fc17dd6d0539893bbb",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-ai"
     },
     {
       "name": "illuminatio-testdata",
-      "commit": "e09d4c0d327ada49e7446d2263314d65a4c55116",
-      "branch": "codex/documentation",
+      "commit": "8868c052804576ea7e1b3d00f115f918edfc69aa",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-testdata"
     },
     {
       "name": "illuminatio-integration",
-      "commit": "752ad6408bbb85e95aa2bfa7a50f478a21bf9c93",
-      "branch": "codex/documentation",
+      "commit": "441f453d9eb838249119823e1178fd23c345a69a",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-integration"
     },
     {
       "name": "illuminatio-fix",
-      "commit": "e9f9d62e9d71d3512116098a22fda4f09368b9c1",
-      "branch": "codex/documentation",
+      "commit": "c3496514ea756a095c84a27a68148905456358b3",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-fix"
     },
     {
       "name": "illuminatio-connect",
-      "commit": "7c7ae0a9eefc4ef6fd3e033e0359dd72d32713b4",
-      "branch": "codex/documentation",
+      "commit": "0977b638ce14c5d74be7632c7ab61cfdc94d637e",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-connect"
     },
     {
       "name": "illuminatio-blockchain",
-      "commit": "3f34e8aa6abff64987d656838f9517b916470d84",
-      "branch": "codex/documentation",
+      "commit": "eec9bc4818661dfa2a30ce1396f7882e7406386c",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-blockchain"
     },
     {
       "name": "illuminatio-report",
-      "commit": "e1d010179c4b04449d2dbfd67dfbd4a142b0a366",
-      "branch": "codex/documentation",
+      "commit": "008b8c72b00818b63d4b303c3f644c90b146a367",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-report"
     },
     {
       "name": "illuminatio-archetype",
-      "commit": "380645d70f1b3524ff3b3dc715f9bad665c6929e",
-      "branch": "codex/documentation",
+      "commit": "519d42ada02e761df9583f69ecc208e55ed6731e",
+      "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-archetype"
     }
   ]
