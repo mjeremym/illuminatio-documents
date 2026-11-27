@@ -1,4 +1,5 @@
 import {themes as prismThemes} from 'prism-react-renderer';
+import javadocManifest from './src/generated/javadoc-manifest.json' with {type: 'json'};
 
 const siteUrl = process.env.DOCS_SITE_URL || 'https://docs.illuminatio.digital';
 const baseUrl = process.env.DOCS_BASE_URL || '/';
@@ -22,7 +23,10 @@ const config = {
     },
   },
   themes: ['@docusaurus/theme-mermaid'],
-  staticDirectories: ['static', '../images'],
+  staticDirectories: [
+    ...(javadocManifest.publishedCount > 0 ? ['static'] : []),
+    '../images',
+  ],
   presets: [
     [
       'classic',
