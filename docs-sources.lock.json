@@ -219,7 +219,7 @@
     },
     {
       "name": "illuminatio-archetype",
-      "commit": "519d42ada02e761df9583f69ecc208e55ed6731e",
+      "commit": "c3a6a3a174f6aec2b78959e253774558a66b89bf",
       "branch": "master",
       "repository": "https://github.com/mjeremym/illuminatio-archetype"
     }
