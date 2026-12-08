@@ -80,10 +80,10 @@
       "repository": "https://github.com/mjeremym/illuminatio-trade"
     },
     {
-      "name": "illuminatio-allocation",
+      "name": "illuminatio-transformation",
       "commit": "01f0b9346907fa0cf1a55d4ea16ba89a1b1a4813",
       "branch": "master",
-      "repository": "https://github.com/mjeremym/illuminatio-allocation"
+      "repository": "https://github.com/mjeremym/illuminatio-transformation"
     },
     {
       "name": "illuminatio-portfolio",
