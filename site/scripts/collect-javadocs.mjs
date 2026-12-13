@@ -3,6 +3,7 @@ import {existsSync} from 'node:fs';
 import {cp, mkdir, readFile, readdir, rm, stat, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {mavenProjects} from '../../../illuminatio-parent/scripts/documentation/maven-source-roots.mjs';
 
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const siteRoot = path.resolve(scriptDirectory, '..');
@@ -51,22 +52,22 @@ async function latestModified(files) {
   return latest;
 }
 
-async function inspectModule(name) {
+async function inspectProject(repository, project) {
+  const name = project.name;
   if (!/^illuminatio-[a-z0-9-]+$/.test(name)) {
     throw new Error(`Unsafe reactor module name: ${name}`);
   }
-  const repository = path.join(developmentsRoot, name);
-  const sourceRoot = path.join(repository, 'src', 'main', 'java');
+  const sourceRoot = path.join(project.sourceRoot, 'java');
   const javaSources = (await filesUnder(sourceRoot)).filter((file) => file.endsWith('.java'));
   if (javaSources.length === 0) return null;
 
-  const outputRoot = path.join(repository, 'target', 'reports', 'apidocs');
+  const outputRoot = path.join(project.directory, 'target', 'reports', 'apidocs');
   const index = path.join(outputRoot, 'index.html');
   if (!existsSync(index)) {
     return {name, repository, state: 'missing', reason: 'Javadoc has not been generated'};
   }
 
-  const freshnessInputs = [...javaSources, path.join(repository, 'pom.xml'), path.join(parentRoot, 'pom.xml')]
+  const freshnessInputs = [...javaSources, path.join(project.directory, 'pom.xml'), path.join(repository, 'pom.xml'), path.join(parentRoot, 'pom.xml')]
     .filter((file) => existsSync(file));
   const sourceModified = await latestModified(freshnessInputs);
   const outputModified = (await stat(index)).mtimeMs;
@@ -85,8 +86,21 @@ async function inspectModule(name) {
 }
 
 async function main() {
-  const inspected = (await Promise.all((await reactorModules()).map(inspectModule)))
-    .filter(Boolean);
+  const projects = (await reactorModules()).flatMap((name) => {
+    const repository = path.join(developmentsRoot, name);
+    return mavenProjects(repository).map((project) => ({repository, project}));
+  });
+  const parentPom = await readFile(path.join(parentRoot, 'pom.xml'), 'utf8');
+  for (const match of parentPom.matchAll(/<module>\s*([^<]+?)\s*<\/module>/g)) {
+    if (match[1].startsWith('../')) continue;
+    const directory = path.resolve(parentRoot, match[1]);
+    if (!directory.startsWith(parentRoot + path.sep)) throw new Error('Application module escapes parent');
+    projects.push(...mavenProjects(directory).map((project) => ({repository: parentRoot, project})));
+  }
+  const inspected = (await Promise.all(projects.map(({repository, project}) =>
+    inspectProject(repository, project)))).filter(Boolean);
+  const names = inspected.map((project) => project.name);
+  if (new Set(names).size !== names.length) throw new Error('Duplicate Javadoc artifact identity');
   const unavailable = inspected.filter((module) => module.state !== 'published');
 
   if (unavailable.length > 0 && !allowMissing) {

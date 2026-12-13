@@ -64,6 +64,7 @@ function repositoryInfo(repository) {
     name,
     path: repository,
     commit,
+    sourceRef: runGit(repository, ['config', 'illuminatio.source-ref']) || commit,
     branch,
     dirty: status.length > 0,
     remote: githubBase(remote, name),
@@ -196,7 +197,7 @@ function splitLinkTarget(rawTarget) {
 
 function linkToSource(info, absoluteTarget) {
   const repositoryRelative = path.relative(info.path, absoluteTarget).split(path.sep).join('/');
-  return `${info.remote}/blob/${info.commit}/${encodeURI(repositoryRelative)}`;
+  return `${info.remote}/blob/${info.sourceRef ?? info.commit}/${encodeURI(repositoryRelative)}`;
 }
 
 function githubSourceTarget(target, repositories) {
